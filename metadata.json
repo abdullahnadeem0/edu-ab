@@ -1,0 +1,6 @@
+{
+  "name": "Scholarship & Education Management Dashboard",
+  "description": "Professional SaaS dashboard for managing education scholarships, students, agents, universities, and visa processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
