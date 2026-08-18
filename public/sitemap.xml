@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/dashboard</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/students</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/agents</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/universities</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/scholarships</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/applications</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/visa-processing</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/documents</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/payments</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/reports</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/analytics</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/notifications</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/profile</loc>
+  </url>
+
+  <url>
+    <loc>https://edu-ab.vercel.app/settings</loc>
+  </url>
+
+</urlset>
